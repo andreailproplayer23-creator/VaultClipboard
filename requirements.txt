@@ -1,0 +1,5 @@
+customtkinter
+pyperclip
+Pillow
+pywin32
+cryptography

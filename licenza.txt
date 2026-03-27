@@ -1,0 +1,17 @@
+MIT License
+
+Copyright (c) 2026 Vault Clipboard Pro - [Il Tuo Nome/Username]
+
+Con la presente si concede, a chiunque ottenga una copia di questo software e dei 
+relativi file di documentazione (il "Software"), il permesso di utilizzare il 
+Software senza restrizioni, inclusi, senza limitazioni, i diritti di utilizzare, 
+copiare, modificare, fondere, pubblicare, distribuire, redigere licenze e/o vendere 
+copie del Software, a condizione che l'avviso di copyright di cui sopra e questo 
+avviso di autorizzazione siano inclusi in tutte le copie o parti sostanziali del Software.
+
+IL SOFTWARE VIENE FORNITO "COSÌ COM'È", SENZA GARANZIE DI ALCUN TIPO, ESPLICITE O 
+IMPLICITE, INCLUSE, MA NON LIMITATE A, GARANZIE DI COMMERCIABILITÀ, IDONEITÀ PER 
+UN FINE PARTICOLARE E NON VIOLAZIONE. IN NESSUN CASO GLI AUTORI O I TITOLARI DEL 
+COPYRIGHT SARANNO RESPONSABILI PER QUALSIASI RECLAMO, DANNO O ALTRA RESPONSABILITÀ, 
+SIA IN UN'AZIONE DI CONTRATTO, ILLECITO O ALTRO, DERIVANTE DA, FUORI DA O IN 
+CONNESSIONE CON IL SOFTWARE O L'USO O ALTRI RAPPORTI NEL SOFTWARE.
